@@ -19,9 +19,9 @@
 # Note on age: idade is the age in completed years at data extraction (30 September 2026). The dates
 # of testing come from the device reports and are not part of the de-identified file. By age at the
 # date of testing, all 20 pairs stayed within the matching tolerance of 3 years and five pairs (2, 3,
-# 6, 16 and 20) included a participant younger than 18 years: in pairs 2 and 20 the patient was 17 at
-# testing and 18 at data extraction. Blocks 3 and 10 repeat the analyses of minors with this
-# classification, identifying these pairs by number.
+# 6, 16 and 20) included a participant younger than 18 years: in pairs 2 and 20 the patient was
+# younger than 18 at testing and 18 at data extraction. Blocks 3 and 10 repeat the analyses of minors
+# with this classification, identifying these pairs by number.
 #
 # Changes from v4 (first submission), made in response to the reviewers:
 #   - Hodges-Lehmann estimates are now the median of the Walsh averages, computed directly (see hl());
